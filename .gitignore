@@ -1,0 +1,33 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go coverage files
+*.cover
+*.coverprofile
+coverage.out
+
+# Dependency directories (rare, since Go modules are used now)
+vendor/
+
+# IDE / Editor configs
+.vscode/
+.idea/
+*.swp
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Build output
+bin/
+dist/
+
+# Logs
+*.log
+volumes
